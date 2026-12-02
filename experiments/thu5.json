@@ -1,0 +1,29 @@
+{
+  "note": "Tu thu4, them augmentation nang cao (mosaic + doi phong cach FDA va dan vat the nho cho anh synth) de thu hep domain gap va tang recall person.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_person": 2,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
